@@ -27,7 +27,7 @@ const App = () => {
     console.log("form submitted successfully.....!!!!!!!!");
   }
 
-  // ---------------------------cd
+  // ---------------------------
 
   const deleteNote = (idx) => {
     const copyTask = [...task];
@@ -35,7 +35,7 @@ const App = () => {
     console.log(copyTask[idx ]);
     copyTask.splice(idx,1);
     setTask(copyTask);
-    console.log("Noted delted successfully !!!");
+    console.log("Noted delted successfully !!!!");
   };
   // ------------------------------------------------------------------------------------------------------------------------
 
